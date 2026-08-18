@@ -282,7 +282,7 @@
 
     <!-- ASCII Label -->
     <text x="234" y="405" font-family="'Courier New',monospace" font-size="10" fill="#94A3B8" text-anchor="middle" opacity="0" letter-spacing="2">
-      BENNY.DANIEL.PAUL
+      OBSERVE.ANALYZE.EXECUTE.
       <animate attributeName="opacity" values="0;0.7" dur="0.3s" begin="4s" fill="freeze"/>
     </text>
 
